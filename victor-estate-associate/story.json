@@ -1,0 +1,91 @@
+{
+ "slug": "victor-estate-associate",
+ "client_display_name": "Victor Estate & Associate",
+ "city": "Ahmedabad",
+ "state": "Gujarat",
+ "phone": "+91 95400 07979",
+ "story": "S10",
+ "story_name": "The Growing Family",
+ "cast": "west",
+ "style": "festive_lights",
+ "headline_variant": "H1",
+ "locked": true,
+ "brand": {
+  "primary": "#101A35",
+  "accent": "#D98E32"
+ },
+ "logo": "NEEDS_LOGO",
+ "group_id": "S10-west-festive_lights-g1",
+ "chapters": [
+  {
+   "label": "01 \u00b7 The Dream",
+   "line1": "Find Your Dream Home",
+   "line2": "with Victor Estate & Associate",
+   "sub": "Scroll to begin your story."
+  },
+  {
+   "label": "02 \u00b7 The Decision",
+   "line1": "A Little One",
+   "line2": "Is Coming.",
+   "sub": "A Little One Is Coming."
+  },
+  {
+   "label": "03 \u00b7 The Home",
+   "line1": "Room to",
+   "line2": "Grow.",
+   "sub": "Room to Grow."
+  }
+ ],
+ "scenes": [
+  {
+   "n": 1,
+   "title": "Painting the Tiny Room",
+   "line": "A little one is coming"
+  },
+  {
+   "n": 2,
+   "title": "The Squeezed Crib",
+   "line": "No room to grow"
+  },
+  {
+   "n": 3,
+   "title": "The Sample Flat",
+   "line": "Hand on the belly"
+  },
+  {
+   "n": 4,
+   "title": "Booking Day",
+   "line": "Balloons and sweets"
+  },
+  {
+   "n": 5,
+   "title": "The Nursery",
+   "line": "Her own room"
+  },
+  {
+   "n": 6,
+   "title": "First Steps",
+   "line": "With Victor Estate & Associate"
+  }
+ ],
+ "hero_weight_kb": 600,
+ "scene_sizes_kb": {
+  "s1": 93,
+  "s2": 100,
+  "s3": 97,
+  "s4": 104,
+  "s5": 95,
+  "s6": 109
+ },
+ "images_generated": 5,
+ "images_used": 3,
+ "images_wasted": 2,
+ "method": "Faridabad reuse build: donor scenes recomposited, nameboard with new client name.",
+ "nameboard": "composited",
+ "nameboard_status": "named",
+ "defects": [
+  "s1-v1 kept: ultrasound frame right-of-centre, husband's lower face grazes paste zone; 1 regen used (v2 worse \u2014 wife's + toddler's faces inside paste zone) so v1 restored; comp1 paste sits inside the frame, reads clean",
+  "s2-v1 kept: window bottom-left, toddler's head grazes paste bottom edge; 1 regen used (v2 worse \u2014 both parents' faces inside paste zone) so v1 restored; comp2 paste sits inside the window, reads clean",
+  "pre-existing shared-group defects: portal door frames in s3/s5 slightly narrower than 50% paste \u2014 soft feathered rectangle edge visible in stills, engine crossfade softens in motion"
+ ]
+}
