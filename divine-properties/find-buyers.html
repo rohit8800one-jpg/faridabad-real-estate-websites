@@ -1,0 +1,40 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Find Buyers — Divine Properties — Homes in Faridabad — Homes in Faridabad, Faridabad</title>
+<style>*{box-sizing:border-box;font-family:system-ui,sans-serif}body{margin:0;background:#0d1420;color:#fff;padding:20px}
+.card{background:#16202f;border:1px solid #c9a227;border-radius:16px;padding:24px;max-width:600px;margin:auto}
+h1{color:#e8c766;margin:0 0 6px}.sub{color:#b8c4d6;margin-bottom:16px}
+input{width:100%;padding:14px;border-radius:10px;border:1px solid #2a3a52;background:#0d1420;color:#fff;font-size:16px}
+.btn{display:block;width:100%;padding:15px;border:0;border-radius:12px;background:#c9a227;color:#0d1420;font-size:17px;font-weight:700;margin-top:12px;cursor:pointer}
+.tabs{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin:16px 0}
+.tab{padding:13px;border-radius:10px;border:1px solid #c9a227;background:transparent;color:#e8c766;font-weight:700;cursor:pointer}
+.tab.on{background:#c9a227;color:#0d1420}
+.row{background:#0d1420;border:1px solid #2a3a52;border-radius:12px;padding:14px;margin:10px 0}
+.name{font-weight:700;font-size:17px}.meta{color:#b8c4d6;font-size:14px;margin-top:3px}
+.tag{display:inline-block;background:#2456a6;color:#fff;border-radius:20px;padding:2px 10px;font-size:12px;font-weight:700}
+.tagv{background:#1e7d46}.acts{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}
+.act{text-align:center;padding:11px;border-radius:10px;text-decoration:none;font-weight:700}
+.call{background:#c9a227;color:#0d1420}.wa{background:#25d366;color:#062b16}
+.note{color:#b8c4d6;font-size:14px;line-height:1.6}</style></head><body><div class="card" id="app"></div>
+<script>
+const owners=[["Kunal Jewellers", "Shop 137-138, Sector 15", "9311811157"], ["GIVA Jewellery", "Sector 15", "9019600726"], ["SHINE JEWELS", "SCF 47, HUDA Market, Sector 15", "9911818343"], ["Ring of Memories", "SCF 76, Sector 15", "9899677088"], ["Allure Exclusives", "Sector 15 Market", "9650057775"], ["Amit Abhushan Bhandar", "Saini Market Rd", "9911600016"], ["MITTAL HOSPITAL", "Sector 16", "9650315475"], ["Sarvodaya Hospital", "Sector 8, YMCA Rd", "9654501414"], ["Metro Cancer Care Centre", "Sector 16A", "8860444446"], ["TATA.CARS Magan Wheels", "Mathura Rd", "8879974859"], ["Mahindra United Automobiles", "NH-19, Mathura Rd", "7290090096"], ["Mahindra Prime Automobiles", "Mathura Rd", "8879759081"], ["TATA.CARS Autovikas", "Mathura Rd", "9619501083"], ["New Samrat Electronics", "BK Chowk, NIT", "9810112345"], ["Croma NIT", "Neelam Bata Rd, NIT", "7209826000"], ["Great Eastern Retail", "BK Chowk, NIT", "9899012345"], ["VIJAY SALES NIT", "Neelam Bata Rd, NIT", "7977090909"]];
+let tab='own';
+function login(){document.getElementById('app').innerHTML=
+'<h1>🔍 Find Buyers</h1><div class="sub">Divine Properties — Homes in Faridabad — Homes in Faridabad · Faridabad<br>View buyers and leading business owners in your area.</div>'+
+'<input id="pw" type="password" placeholder="Password"><button class="btn" onclick="check()">View Buyers →</button>'}
+function check(){if(document.getElementById('pw').value=='leadsmind2026')show();else alert('Incorrect password');}
+function show(){
+ let body='';
+ if(tab=='own'){
+  body=owners.map(x=>'<div class="row"><span class="tag">POTENTIAL BUYER</span><div class="name">'+x[0]+'</div>'+
+  '<div class="meta">📍 '+x[1]+', Faridabad</div><div class="meta">📞 +91 '+x[2]+'</div>'+
+  '<div class="acts"><a class="act call" href="tel:+91'+x[2]+'">📞 Call</a>'+
+  '<a class="act wa" href="https://wa.me/91'+x[2]+'" target="_blank">💬 WhatsApp</a></div></div>').join('');
+ }else{
+  body='<div class="row"><span class="tag tagv">VERIFIED BUYERS</span><div class="note" style="margin-top:10px">Verified buyers who have shown interest in properties on Instagram and Facebook are added here daily, with name, area, budget and contact details. Paid clients are connected with these buyers directly.</div></div>';
+ }
+ document.getElementById('app').innerHTML=
+ '<h1>🔍 Find Buyers — Faridabad</h1><div class="sub">Exclusive list for Divine Properties — Homes in Faridabad — Homes in Faridabad</div>'+
+ '<div class="tabs"><button class="tab '+(tab=='ver'?'on':'')+'" onclick="tab=\'ver\';show()">🔥 Verified Buyers</button>'+
+ '<button class="tab '+(tab=='own'?'on':'')+'" onclick="tab=\'own\';show()">🏪 Potential Buyers</button></div>'+body;}
+login();
+</script></body></html>
